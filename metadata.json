@@ -1,0 +1,6 @@
+{
+  "name": "TraumaBridge AI",
+  "description": "Intelligent emergency coordination and trauma-care readiness platform for road crash response, featuring AI-assisted incident extraction, transparent simulated hospital matching, and OpenStreetMap visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
